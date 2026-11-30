@@ -314,11 +314,20 @@ export const TopBar: React.FC<TopBarProps> = ({
             onClick={() => setIsMenuOpen((prev) => !prev)}
             title="My Account"
           >
-            <img
-              src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&auto=format&fit=crop&q=80"
-              alt="User Avatar"
-              className="goku-avatar-img"
-            />
+            <div
+              style={{
+                width: '100%',
+                height: '100%',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                backgroundColor: isDarkMode ? '#1e293b' : '#f1f5f9',
+                color: isDarkMode ? '#94a3b8' : '#64748b',
+                borderRadius: '50%',
+              }}
+            >
+              <User size={18} strokeWidth={2} />
+            </div>
           </button>
 
           {/* Sleek Dropdown matching Reference Screenshot Image 2 */}
